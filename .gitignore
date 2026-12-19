@@ -1,0 +1,46 @@
+# ========== Keil / MDK-ARM 编译产物 ==========
+MDK-ARM/*/
+*.axf
+*.hex
+*.bin
+*.o
+*.d
+*.crf
+*.ls
+*.map
+*.htm
+*.dep
+*.lnp
+*.build_log.htm
+*.iex
+*.tra
+*.plg
+
+# ========== Keil 用户/调试配置 ==========
+*.uvoptx
+*.uvguix.*
+*.uvguix*
+*.uvopt
+*.scvd
+
+# ========== 备份与日志 ==========
+*.bak
+*.bak_*
+*.log
+MDK-ARM.bak/
+
+# ========== 本项目没用到的 CMSIS 大件 ==========
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/Lib/
+Drivers/CMSIS/NN/
+Drivers/CMSIS/RTOS/
+Drivers/CMSIS/RTOS2/
+Drivers/CMSIS/Core_A/
+Drivers/CMSIS/docs/
+
+# ========== IDE / 系统 ==========
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.docx
